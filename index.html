@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brew &amp; Bean Café | New Delhi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo">Brew &amp; Bean</a>
+  <button class="burger" aria-label="Menu">☰</button>
+  <div class="links">
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#visit">Visit</a>
+    <a href="#visit" class="btn">Reserve a Table</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div>
+    <small>SINCE 2019 · NEW DELHI</small>
+    <h1>Freshly Brewed Happiness</h1>
+    <p>Small-batch coffee, warm pastries and a cozy corner to relax. Come for the coffee, stay for the conversation.</p>
+    <a href="#menu" class="btn">View Menu</a>
+    <a href="#visit" class="btn ghost">Reserve a Table</a>
+  </div>
+  <div class="cup">☕</div>
+</header>
+
+<section id="menu">
+  <div class="head"><small>OUR MENU</small><h2>Made Fresh, Every Day</h2></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="menu" id="list"></div>
+</section>
+
+<section id="about" style="background:#fff">
+  <div class="about">
+    <div>
+      <div class="head" style="text-align:left;margin-bottom:18px"><small>OUR STORY</small><h2>A Cozy Corner in the City</h2></div>
+      <p>We started with one coffee machine and a simple idea: serve honest coffee in a place that feels like home.</p>
+      <p>Today we roast in small batches, bake every morning and welcome students, families and remote workers all day.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>25+</b>Coffee &amp; tea blends</div>
+      <div class="stat"><b>8 AM</b>Opens daily</div>
+      <div class="stat"><b>Free</b>Fast Wi-Fi</div>
+      <div class="stat"><b>100%</b>Fresh baked</div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="head"><small>VISIT US</small><h2>Reserve Your Table</h2></div>
+  <div class="box">
+    <div>
+      <h3>Find Us</h3>
+      <p>📍 12, Market Road, New Delhi</p>
+      <p>🕗 Mon – Sun: 8:00 AM – 11:00 PM</p>
+      <p>📞 +91 00000 00000</p>
+      <p>✉️ hello@brewandbean.example</p>
+    </div>
+    <form id="form">
+      <input id="name" placeholder="Your name">
+      <input id="phone" placeholder="Phone number" inputmode="numeric">
+      <input id="date" type="date">
+      <select id="guests"><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select>
+      <button class="btn" type="submit">Reserve Table</button>
+      <p id="msg"></p>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 Brew &amp; Bean Café · Concept website designed and built by Vivek Kumar</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
